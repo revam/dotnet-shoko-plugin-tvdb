@@ -1362,7 +1362,7 @@ public static class TvdbEntityMapper
     /// <summary>
     /// Parses a date TvDB may know only part of: <c>yyyy-MM-dd</c>,
     /// <c>yyyy-MM</c> or <c>yyyy</c>, possibly with a time after it, and with
-    /// an unknown part written as zeroes.
+    /// an unknown part written as zeroes, or an unknown year as year 1.
     /// </summary>
     /// <remarks>
     /// A part that is zero or out of range is taken as unknown, and so is a
@@ -1383,7 +1383,7 @@ public static class TvdbEntityMapper
 
         // A part too long for a number is out of range, so unknown.
         var numbers = parts.Select(part => int.TryParse(part, NumberStyles.None, CultureInfo.InvariantCulture, out var number) ? number : -1).ToList();
-        int? year = numbers[0] is >= 1 and <= 9999 ? numbers[0] : null;
+        int? year = numbers[0] is >= 2 and <= 9999 ? numbers[0] : null;
         int? month = numbers.Count > 1 && numbers[1] is >= 1 and <= 12 ? numbers[1] : null;
         int? day = month is { } knownMonth && numbers.Count > 2 && numbers[2] >= 1 && numbers[2] <= DaysInMonth(year, knownMonth) ? numbers[2] : null;
         if (year is null && month is null)

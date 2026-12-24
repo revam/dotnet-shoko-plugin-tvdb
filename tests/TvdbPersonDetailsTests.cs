@@ -232,6 +232,7 @@ public class TvdbPersonDetailsTests
     [InlineData("1955-02-30", 1955, 2, null)]
     [InlineData("1956-02-29", 1956, 2, 29)]
     [InlineData("0000-05-12", null, 5, 12)]
+    [InlineData("0001-01-27", null, 1, 27)]
     [InlineData("1955-99999999999-01", 1955, null, null)]
     [InlineData("1955-01-99999999999", 1955, 1, null)]
     public void APartialDate_KeepsTheKnownParts(string value, int? year, int? month, int? day)
