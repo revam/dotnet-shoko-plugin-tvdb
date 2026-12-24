@@ -15,6 +15,22 @@
   "icon_url": "https://raw.githubusercontent.com/revam/dotnet-shoko-plugin-tvdb/stable/source/Assets/icon.svg",
   "releases": [
     {
+      "version": "1.6.1",
+      "tag": "v1.6.1",
+      "released_at": "2026-12-24T04:38:28.3391298Z",
+      "channel": "Stable",
+      "release_notes": "A person\u0027s date of birth or death in year 1, which is how TvDB writes an unknown year, is now kept as only its month and day instead of as a full date in year 1. People pick it up on their next refresh.\n\nRequires Shoko Server with abstractions \u00606.0.0-alpha.114\u0060.",
+      "dependencies": [],
+      "archives": [
+        {
+          "runtime": "any",
+          "abstraction": "6.0.0",
+          "url": "https://github.com/revam/dotnet-shoko-plugin-tvdb/releases/download/v1.6.1/TvDB-v1.6.1-any.zip",
+          "checksum": "sha256:f0304044fb27ec282a18f3f7889b731f2111cbd1522b15e23708f001f2cf342b"
+        }
+      ]
+    },
+    {
       "version": "1.6.0",
       "tag": "v1.6.0",
       "released_at": "2026-11-23T03:32:27.4330263Z",
